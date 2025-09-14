@@ -1,0 +1,1 @@
+GEMINI_API_KEY=sk-proj-VMoEzGfyqUckzwwrxmsXSl3RHsQ3YHBbRYn96WRgj6q4c
